@@ -26,6 +26,7 @@ so bar/layout operations can never take them down.
 | Bar | `SUPER + CTRL + T` | Toggle the panel |
 | Add / edit field | `Ctrl+⏎` | Submit |
 | Add / edit field | `Shift+⏎` (or `⏎`) | Newline |
+| Add / edit field | `Ctrl+Tab` | Switch between To do / Completed |
 | Add field | `Esc` | Close panel |
 | Edit field | `Esc` | Cancel edit |
 | Delete dialog | `← →` | Move selection |

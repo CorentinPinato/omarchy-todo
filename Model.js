@@ -135,12 +135,18 @@ function parseStore(raw) {
 }
 
 // Filter is "todo" or "done"; anything else shows the active tasks.
+// Completed tasks show most-recently-updated first; active tasks keep add order.
 function visibleItems(items, filter) {
   var list = coerceItems(items)
   var wantDone = String(filter) === "done"
   var out = []
   for (var i = 0; i < list.length; i++) {
     if ((list[i].done === true) === wantDone) out.push(list[i])
+  }
+  if (wantDone) {
+    out.sort(function(a, b) {
+      return b.updatedAt - a.updatedAt
+    })
   }
   return out
 }
